@@ -3,9 +3,11 @@
 The Flockmind design document can be found [here][FLOCKMIND-DESIGN].
 
 Most conversations about the flockmind project occur on the [goonstation discord][GOON-DISCORD] in a thread under #imcoder!
+There are also long-form discussions about design, game flow and features in the [Discussions tab][GH-DISCUSS]
 
 [FLOCKMIND-DESIGN]: https://hackmd.io/@goonstation/flockplan
 [GOON-DISCORD]: https://discord.goonstation.space
+[GH-DISCUSS]: https://github.com/stonepillars/goon-flock/discussions
 
 ## Getting Started
 
